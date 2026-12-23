@@ -64,7 +64,7 @@ async function createOracleScript() {
     sender: account.address, // sender
     description: '', // description
     schema: '{repeat:u64}/{response:string}', // schema
-    sourceCodeUrl: 'https://ipfs.io/ipfs/QmSSrgJ6QuFDJHyC2SyTgnHKRBhPdLHUD2tJJ86xejrCfn' // source code url
+    sourceCodeUrl: 'https://ipfs.filebase.io/ipfs/QmSSrgJ6QuFDJHyC2SyTgnHKRBhPdLHUD2tJJ86xejrCfn' // source code url
   })
 
   // Convert to properly formatted message with type URL
@@ -117,7 +117,7 @@ def main():
         name="Hello World!",
         description="",
         schema="{repeat:u64}/{response:string}",
-        source_code_url="https://ipfs.io/ipfs/QmSSrgJ6QuFDJHyC2SyTgnHKRBhPdLHUD2tJJ86xejrCfn",
+        source_code_url="https://ipfs.filebase.io/ipfs/QmSSrgJ6QuFDJHyC2SyTgnHKRBhPdLHUD2tJJ86xejrCfn",
         code=open("hello_world.wasm", "rb").read(),
         owner=sender,
         sender=sender,
